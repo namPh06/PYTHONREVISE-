@@ -1,0 +1,16 @@
+species,island,bill_length_mm,bill_depth_mm,flipper_length_mm,body_mass_g,sex
+Adelie,Torgensen,39.1,18.7,181,3750,MALE
+Adelie,Torgensen,39.5,17.4,186,3800,FEMALE
+Adelie,Torgensen,40.3,18,195,3250,FEMALE
+Adelie,Torgensen,,,,,
+Adelie,Torgensen,36.7,19.3,193,3450,FEMALE  
+Adelie,Torgensen,39.3,20.6,190,3650,MALE
+Adelie,Torgensen,38.9,17.8,181,3625,FEMALE
+Adelie,Torgensen,39.2,19.6,195,4675,MALE
+Adelie,Torgensen,34.1,18.1,193,3475,
+Adelie,Torgensen,42,20.2,190,4250,
+Adelie,Torgensen,37.8,17.1,186,3300,
+Adelie,Torgensen,37.8,17.3,180,3700,
+Adelie,Torgensen,41.1,17.6,182,3200,FEMALE
+Adelie,Torgensen,38.6,21.2,191,3800,MALE
+Adelie,Torgensen,34.6,21.1,198,4400,MALE

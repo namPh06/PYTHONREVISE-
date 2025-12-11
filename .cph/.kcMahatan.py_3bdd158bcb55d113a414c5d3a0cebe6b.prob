@@ -1,0 +1,1 @@
+{"name":"Local: kcMahatan","url":"c:\\Users\\ADMIN\\Documents\\PythonRevise\\kcMahatan.py","tests":[{"id":1764674747662,"input":"3\n1 4\n0 0\n1.68 2.05\n6.9 5.4321\n1.57 9.12 4.8 5.1273\n3.12935 7.12 8.498","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\ADMIN\\Documents\\PythonRevise\\kcMahatan.py","group":"local","local":true}

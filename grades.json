@@ -1,0 +1,7 @@
+{
+    "grades": [
+        {"name": "An", "subject": "Math", "grade": "9"},
+        {"name": "An", "subject": "Physics", "grade": "8"},
+        {"name": "Binh", "subject": "Math", "grade": "6"}
+    ]
+}

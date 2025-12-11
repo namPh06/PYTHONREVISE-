@@ -1,0 +1,9 @@
+{
+    "sales": [
+        {"month": "Jan", "store": "A", "revenue": "1200"},
+        {"month": "Jan", "store": "B", "revenue": "900"},
+        {"month": "Feb", "store": "A", "revenue": "1500"},
+        {"month": "Feb", "store": "B", "revenue": "1100"}, 
+        {"month" : "Jan", "store" : "A" ,"revenue" : "1000"} 
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "weather": [
+        {"date": "2024-01-01", "temp": "24", "humidity": "60"},
+        {"date": "2024-01-01", "temp": "26", "humidity": "55"},
+        {"date": "2024-01-02", "temp": "23", "humidity": "70"},
+        {"date": "2024-01-01", "temp": "23", "humidity": "70"}
+    ]
+}
